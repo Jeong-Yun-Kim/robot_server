@@ -9,7 +9,7 @@
 ```bash
 python3 robot_status_uploader.py \
   --robot leader \
-  --server http://192.168.0.83:8080
+  --server http://192.168.0.xx:8000
 ```
 
 ### 팔로워 로봇
@@ -17,5 +17,5 @@ python3 robot_status_uploader.py \
 ```bash
 python3 robot_status_uploader.py \
   --robot follower \
-  --server http://192.168.0.83:8080
+  --server http://192.168.0.xx:8000
 ```
